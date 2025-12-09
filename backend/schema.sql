@@ -1,0 +1,3 @@
+-- LearnLynk Tech Test - Task 1: Schema
+create extension if not exists "pgcrypto";
+...
